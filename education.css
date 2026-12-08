@@ -513,3 +513,69 @@
     .edu-card .edu-points li + li {
         margin-top: 0.35rem;
     }
+
+/* student card: the named profile photo next to the ISMT details */
+.edu-student {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    max-width: 760px;
+    margin: 0 auto 28px;
+    padding: 14px 20px 14px 14px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+
+    .edu-student-pic {
+        flex: 0 0 auto;
+        width: 84px;
+        height: 84px;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 3px solid rgba(79, 216, 176, 0.6);
+        box-shadow: 0 0 22px rgba(79, 216, 176, 0.25);
+    }
+
+    .edu-student img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transform: scale(1.9);
+        transform-origin: 50% 42%;
+        display: block;
+    }
+
+    .edu-student figcaption {
+        line-height: 1.45;
+        color: rgba(255, 255, 255, 0.75);
+        font-size: 0.95rem;
+    }
+
+    .edu-student strong {
+        color: #fff;
+        font-size: 1.1rem;
+    }
+
+.edu-student-line {
+    display: block;
+    margin-top: 2px;
+}
+
+@media (max-width: 640px) {
+    .edu-student {
+        gap: 14px;
+        padding: 12px 14px 12px 12px;
+    }
+
+        .edu-student-pic {
+            width: 64px;
+            height: 64px;
+        }
+
+        .edu-student figcaption {
+            font-size: 0.88rem;
+        }
+}
