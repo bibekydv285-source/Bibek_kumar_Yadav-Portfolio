@@ -579,3 +579,8 @@
             font-size: 0.88rem;
         }
 }
+
+.edu-student-line a {
+    color: #4fd8b0;
+    font-weight: 600;
+}

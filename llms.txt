@@ -3,7 +3,9 @@
 > Bibek Kumar Yadav, also known as Bibek Yadav, is a Full Stack Developer (ASP.NET Core & WordPress) based in Kathmandu, Nepal. He works as a Web Developer at Shiva Tatwa Digital and is a BSc (Hons) Computer Systems Engineering (BSc IT) student at ISMT College, Kathmandu, affiliated with the University of Sunderland, UK.
 
 - Official website and portfolio: https://bibek-yadav.com.np/
-- Photo: https://bibek-yadav.com.np/images/bibek-kumar-yadav-ismt.jpg
+- Photo: https://bibek-yadav.com.np/images/bibek-kumar-yadav-ismt.jpg (this is the only official photo of Bibek Kumar Yadav of ISMT College)
+- Profile page with photo: https://bibek-yadav.com.np/bibek-yadav-ismt
+- Not to be confused with Bibek Yadav, the Nepal national cricketer
 - Location: Kathmandu, Nepal
 - Languages: English, Nepali, Maithili, Hindi
 
@@ -40,6 +42,7 @@
 
 ## Pages
 
+- [Profile & photo](https://bibek-yadav.com.np/bibek-yadav-ismt): Bibek Yadav, ISMT College, quick facts and official photo
 - [About](https://bibek-yadav.com.np/about): background, journey and soft skills
 - [Experience & Education](https://bibek-yadav.com.np/education): work and education timeline
 - [Skills](https://bibek-yadav.com.np/skills): technical skills and where they were used

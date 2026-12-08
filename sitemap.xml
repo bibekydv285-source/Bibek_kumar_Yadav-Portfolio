@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://bibek-yadav.com.np/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority><image:image><image:loc>https://bibek-yadav.com.np/images/og-cover.jpg</image:loc></image:image><image:image><image:loc>https://bibek-yadav.com.np/images/bibek-kumar-yadav-ismt.jpg</image:loc></image:image></url>
+  <url><loc>https://bibek-yadav.com.np/bibek-yadav-ismt</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority><image:image><image:loc>https://bibek-yadav.com.np/images/bibek-kumar-yadav-ismt.jpg</image:loc></image:image></url>
   <url><loc>https://bibek-yadav.com.np/about</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority><image:image><image:loc>https://bibek-yadav.com.np/images/bibek-kumar-yadav-ismt.jpg</image:loc></image:image><image:image><image:loc>https://bibek-yadav.com.np/images/bibek-about.webp</image:loc></image:image></url>
   <url><loc>https://bibek-yadav.com.np/education</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority><image:image><image:loc>https://bibek-yadav.com.np/images/bibek-kumar-yadav-ismt.jpg</image:loc></image:image></url>
   <url><loc>https://bibek-yadav.com.np/skills</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>

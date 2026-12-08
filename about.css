@@ -1556,3 +1556,135 @@ body {
             max-width: 100%;
         }
 }
+
+/* ---------- Profile page (bibek-yadav-ismt.html) ---------- */
+.pf-card {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 24px 26px;
+    border-radius: var(--radius-lg, 18px);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+    .pf-card h2 {
+        font-size: 1.5rem;
+        margin: 0 0 8px;
+        color: #fff;
+    }
+
+.pf-lead {
+    margin: 0 0 16px;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+}
+
+.pf-facts {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+    .pf-facts th,
+    .pf-facts td {
+        text-align: left;
+        vertical-align: top;
+        padding: 9px 10px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .pf-facts th {
+        width: 34%;
+        font-weight: 600;
+        color: #4fd8b0;
+        white-space: nowrap;
+    }
+
+    .pf-facts td {
+        color: rgba(255, 255, 255, 0.88);
+        overflow-wrap: anywhere;
+    }
+
+    .pf-facts a {
+        color: #7cc7ff;
+    }
+
+.pf-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.pf-more {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 20px;
+    margin-top: 32px;
+}
+
+.pf-box {
+    padding: 22px 24px;
+    border-radius: var(--radius-lg, 18px);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.65;
+}
+
+    .pf-box h2 {
+        font-size: 1.2rem;
+        margin: 0 0 10px;
+        color: #fff;
+    }
+
+    .pf-box p {
+        margin: 0 0 12px;
+    }
+
+.pf-note {
+    font-size: 0.9rem;
+    padding: 10px 12px;
+    border-left: 3px solid #f59e0b;
+    background: rgba(245, 158, 11, 0.08);
+    border-radius: 0 8px 8px 0;
+}
+
+.pf-links {
+    margin: 0;
+    padding-left: 18px;
+}
+
+    .pf-links li {
+        margin-bottom: 6px;
+    }
+
+    .pf-links a {
+        color: #7cc7ff;
+        font-weight: 600;
+    }
+
+@media (max-width: 900px) {
+    .pf-more {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .pf-card {
+        padding: 18px 16px;
+    }
+
+    .pf-facts th {
+        white-space: normal;
+        width: 38%;
+    }
+}
+
+.about-photo-cap a,
+.edu-student-line a {
+    color: #4fd8b0;
+    font-weight: 600;
+}
