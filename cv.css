@@ -141,18 +141,18 @@ ul { list-style: none; }
 
 /* ---------- sidebar ---------- */
 .cv-side {
-    padding: 22px 18px 24px;
+    padding: 16px 18px 24px;
     color: #fff;
     background: var(--navy);
 }
 
 .cv-photo {
-    width: 136px;
-    height: 136px;
-    margin: 0 auto 18px;
-    padding: 5px;
+    width: 126px;
+    height: 126px;
+    margin: 0 auto 22px;
+    padding: 4px;
     border-radius: 50%;
-    background: #23406b;
+    background: #283f5b;
 }
 
     .cv-photo img {
@@ -161,7 +161,7 @@ ul { list-style: none; }
         height: 100%;
         border-radius: 50%;
         object-fit: cover;
-        border: 4px solid var(--gold);
+        border: 4px solid #f59d0a;
     }
 
 .cv-sh {
