@@ -362,7 +362,7 @@ ul { list-style: none; }
         flex: 1;
         min-width: 30px;
         height: 2px;
-        background: linear-gradient(90deg, #d6dce6, transparent);
+        background: #e1e6ee;
     }
 
 .cv-mi {
