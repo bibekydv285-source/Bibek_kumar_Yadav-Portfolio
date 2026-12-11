@@ -5,21 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <title>CV | Bibek Kumar Yadav (Bibek Yadav), Full Stack Developer</title>
-    <meta name="description" content="Interactive CV of Bibek Kumar Yadav (Bibek Yadav): Full Stack Developer (ASP.NET Core &amp; WordPress), Web Developer at Shiva Tatwa Digital and BSc (Hons) student at ISMT College, Kathmandu." />
+    <title>Bibek Kumar Yadav CV | Full Stack Developer (ASP.NET Core &amp; WordPress)</title>
+    <meta name="description" content="CV of Bibek Kumar Yadav (Bibek Yadav): Full Stack Developer (ASP.NET Core &amp; WordPress), Web Developer at Shiva Tatwa Digital and BSc (Hons) Computer Systems Engineering student at ISMT College, Kathmandu." />
     <meta name="author" content="Bibek Kumar Yadav" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="theme-color" content="#0f2547" />
+    <meta name="theme-color" content="#132c52" />
     <link rel="canonical" href="https://bibek-yadav.com.np/cv" />
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content="Bibek Kumar Yadav" />
     <meta property="og:url" content="https://bibek-yadav.com.np/cv" />
-    <meta property="og:title" content="CV of Bibek Kumar Yadav (Bibek Yadav)" />
-    <meta property="og:description" content="Full Stack Developer (ASP.NET Core &amp; WordPress), Web Developer at Shiva Tatwa Digital and BSc (Hons) student at ISMT College, Kathmandu." />
+    <meta property="og:title" content="Bibek Kumar Yadav CV" />
+    <meta property="og:description" content="Full Stack Developer (ASP.NET Core &amp; WordPress) · Web Developer at Shiva Tatwa Digital · BSc (Hons) student at ISMT College, Kathmandu." />
     <meta property="og:image" content="https://bibek-yadav.com.np/images/bibek-kumar-yadav-ismt.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="1200" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bibek Kumar Yadav CV" />
     <meta name="twitter:image" content="https://bibek-yadav.com.np/images/bibek-kumar-yadav-ismt.jpg" />
     <script type="application/ld+json">
 {
@@ -27,7 +28,7 @@
   "@type": "ProfilePage",
   "@id": "https://bibek-yadav.com.np/cv#webpage",
   "url": "https://bibek-yadav.com.np/cv",
-  "name": "CV | Bibek Kumar Yadav (Bibek Yadav), Full Stack Developer",
+  "name": "Bibek Kumar Yadav CV",
   "inLanguage": "en",
   "isPartOf": { "@id": "https://bibek-yadav.com.np/#website" },
   "mainEntity": { "@id": "https://bibek-yadav.com.np/#person" },
@@ -38,33 +39,235 @@
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link href="footer-cv.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="cv.css" rel="stylesheet" />
 </head>
-<body class="cv-page">
+<body>
 
-    <header class="cv-topbar">
-        <a class="cv-logo" href="index.html">Bibek<span>.</span></a>
-        <div class="cv-topbar-actions">
-            <a class="cv-btn cv-btn--line cv-btn--sm" href="index.html" aria-label="Back to portfolio"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg><span>Portfolio</span></a>
-            <button type="button" class="cv-btn cv-btn--line cv-btn--sm" id="cvPrint" aria-label="Print CV"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></svg><span>Print</span></button>
-            <a class="cv-btn cv-btn--primary cv-btn--sm" href="Bibek_Kumar_Yadav_CV.pdf" download="Bibek_Kumar_Yadav_CV.pdf" aria-label="Download CV (PDF)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download PDF</span></a>
+    <!-- document toolbar (not printed) -->
+    <header class="doc-bar">
+        <div class="doc-file">
+            <span class="doc-file-ic" aria-hidden="true">CV</span>
+            <div>
+                <strong>Bibek_Kumar_Yadav_CV</strong>
+                <span>2 pages · <a href="index.html">bibek-yadav.com.np</a></span>
+            </div>
+        </div>
+        <div class="doc-actions">
+            <button type="button" class="doc-btn" id="docCopy" aria-label="Copy link to this CV">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+                <span class="doc-btn-text">Copy link</span>
+            </button>
+            <button type="button" class="doc-btn" id="docShare" aria-label="Share this CV" hidden>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+                <span class="doc-btn-text">Share</span>
+            </button>
+            <button type="button" class="doc-btn" id="docPrint" aria-label="Print this CV">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></svg>
+                <span class="doc-btn-text">Print</span>
+            </button>
+            <a class="doc-btn doc-btn--main" href="Bibek_Kumar_Yadav_CV.pdf" download="Bibek_Kumar_Yadav_CV.pdf" aria-label="Download CV as PDF">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+                <span class="doc-btn-text">Download PDF</span>
+            </a>
         </div>
     </header>
 
-    <main class="cv-page-main">
-        <div id="cvPage">
-            <noscript>
-                <h1>Bibek Kumar Yadav: CV</h1>
-                <p>Full Stack Developer (ASP.NET Core &amp; WordPress). <a href="Bibek_Kumar_Yadav_CV.pdf">Open the CV as a PDF</a>.</p>
-            </noscript>
-        </div>
+    <main class="doc-stage" id="docStage">
+
+        <!-- ================= PAGE 1 ================= -->
+        <article class="cv-page" aria-label="CV page 1">
+            <aside class="cv-side">
+                <div class="cv-photo"><img src="images/bibek-cv.webp" alt="Bibek Kumar Yadav (Bibek Yadav)" width="150" height="150" /></div>
+
+                <h2 class="cv-sh">Contact</h2>
+                <ul class="cv-contact">
+                    <li><span class="cv-ci" aria-hidden="true">&#9742;</span><a href="tel:+9779763244805">+977 9763244805</a></li>
+                    <li><span class="cv-ci" aria-hidden="true">@</span><a href="mailto:bibekydv51@gmail.com">Bibekydv51@gmail.com</a></li>
+                    <li><span class="cv-ci" aria-hidden="true">&#8962;</span><span>Koteshwor, Kathmandu, Nepal</span></li>
+                    <li><span class="cv-ci" aria-hidden="true">W</span><a href="https://bibek-yadav.com.np/">bibek-yadav.com.np</a></li>
+                    <li><span class="cv-ci" aria-hidden="true">in</span><a href="https://www.linkedin.com/in/bibek-yadav-060ba03b2" target="_blank" rel="noopener">linkedin.com/in/bibek-yadav-060ba03b2</a></li>
+                    <li><span class="cv-ci" aria-hidden="true">G</span><a href="https://github.com/bibekydv285-source" target="_blank" rel="noopener">github.com/bibekydv285-source</a></li>
+                </ul>
+
+                <h2 class="cv-sh">Technical Skills</h2>
+                <h3 class="cv-grp">Backend</h3>
+                <ul class="cv-skills">
+                    <li class="l2"><span>C#</span><b>Intermediate</b></li>
+                    <li class="l2"><span>ASP.NET Core</span><b>Intermediate</b></li>
+                    <li class="l2"><span>EF Core</span><b>Intermediate</b></li>
+                    <li class="l2"><span>PHP</span><b>Intermediate</b></li>
+                </ul>
+                <h3 class="cv-grp">Frontend</h3>
+                <ul class="cv-skills">
+                    <li class="l3"><span>HTML5</span><b>Advanced</b></li>
+                    <li class="l3"><span>CSS3</span><b>Advanced</b></li>
+                    <li class="l2"><span>JavaScript</span><b>Intermediate</b></li>
+                    <li class="l2"><span>Bootstrap</span><b>Intermediate</b></li>
+                </ul>
+                <h3 class="cv-grp">Database</h3>
+                <ul class="cv-skills">
+                    <li class="l2"><span>SQL Server</span><b>Intermediate</b></li>
+                    <li class="l2"><span>MySQL</span><b>Intermediate</b></li>
+                </ul>
+                <h3 class="cv-grp">CMS</h3>
+                <ul class="cv-skills">
+                    <li class="l2"><span>WordPress</span><b>Intermediate</b></li>
+                </ul>
+                <h3 class="cv-grp">Cloud &amp; Hosting</h3>
+                <ul class="cv-skills">
+                    <li class="l2"><span>Microsoft Azure</span><b>Intermediate</b></li>
+                    <li class="l2"><span>cPanel &amp; DNS</span><b>Intermediate</b></li>
+                    <li class="l1"><span>Vercel / Cloudflare</span><b>Basic</b></li>
+                </ul>
+            </aside>
+
+            <div class="cv-main">
+                <header class="cv-head">
+                    <h1>Bibek Kumar <span>Yadav</span></h1>
+                    <p class="cv-role">Full Stack Developer <i>|</i> ASP.NET Core &amp; WordPress</p>
+                    <p class="cv-sum">Web developer with <b>3 months of agency experience</b> at Shiva Tatwa Digital, where I designed, built and launched <b>5 live client websites</b>. BSc (Hons) Computer Systems Engineering student skilled in ASP.NET Core, C#, SQL Server and WordPress, deploying on Azure and cPanel.</p>
+                </header>
+
+                <section>
+                    <h2 class="cv-mh"><span class="cv-mi" aria-hidden="true">&#9733;</span>Experience</h2>
+                    <div class="cv-job">
+                        <div class="cv-job-top"><h3>Web Developer</h3><span class="cv-date">Aug 2026 to Present · 3 months</span></div>
+                        <p class="cv-org">Shiva Tatwa Digital · Budhanilkantha, Kathmandu</p>
+                        <ul class="cv-bul">
+                            <li>Designed, developed and launched <b>5 live client websites</b> for yoga schools, a jewellery brand, the agency itself and a founder's personal brand.</li>
+                            <li>Built <b>custom WordPress themes</b> from scratch: responsive, mobile-first, with booking forms, product catalogues and WhatsApp chat.</li>
+                            <li>Handled hosting end to end on <b>cPanel</b>: domains, DNS and addon domains, and migrated the agency website from Hostinger with a full redesign.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="cv-mh"><span class="cv-mi" aria-hidden="true">&#9998;</span>Education</h2>
+                    <ul class="cv-edu">
+                        <li><h3>BSc (Hons) Computer Systems Engineering (BSc IT) <em class="cv-tag-now">Present</em></h3><p>ISMT College, Kathmandu · affiliated with University of Sunderland, UK</p></li>
+                        <li><h3>+2 Management (Business Studies &amp; Economics) <em>Completed</em></h3><p>Khowpa Secondary School</p></li>
+                        <li><h3>SEE (Secondary Education Examination) <em>Completed</em></h3><p>Nabin English School</p></li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="cv-mh"><span class="cv-mi" aria-hidden="true">&#9670;</span>Client Projects · Shiva Tatwa Digital</h2>
+                    <div class="cv-cards">
+                        <div class="cv-card">
+                            <h3>Shiv Tattva Yog School</h3>
+                            <a href="https://shivtattvayogschool.com/" target="_blank" rel="noopener">shivtattvayogschool.com &#8599;</a>
+                            <p>Yoga school site with teacher-training, retreat, Reiki and trek course pages, online booking form and payment pages.</p>
+                            <ul class="cv-tags"><li>WordPress</li><li>Custom Theme</li><li>Booking Form</li></ul>
+                        </div>
+                        <div class="cv-card">
+                            <h3>Pirelune Jewellery Store</h3>
+                            <a href="https://pirelune.com/" target="_blank" rel="noopener">pirelune.com &#8599;</a>
+                            <p>Jewellery store with product catalogue, crystal and price filters, search, custom order bag and blog.</p>
+                            <ul class="cv-tags"><li>WordPress</li><li>Custom Post Type</li><li>JavaScript</li></ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </article>
+
+        <!-- ================= PAGE 2 ================= -->
+        <article class="cv-page" aria-label="CV page 2">
+            <aside class="cv-side">
+                <h2 class="cv-sh">Tools</h2>
+                <h3 class="cv-grp">Development</h3>
+                <ul class="cv-skills">
+                    <li class="l2"><span>Git &amp; GitHub</span><b>Intermediate</b></li>
+                    <li class="l2"><span>Visual Studio Community 2026</span><b>Intermediate</b></li>
+                    <li class="l2"><span>VS Code</span><b>Intermediate</b></li>
+                    <li class="l1"><span>Python</span><b>Basic</b></li>
+                </ul>
+
+                <h2 class="cv-sh">Soft Skills</h2>
+                <ul class="cv-chips">
+                    <li>Problem Solving</li><li>Teamwork</li><li>Client Communication</li><li>Time Management</li><li>Adaptability</li><li>Fast Learner</li>
+                </ul>
+
+                <h2 class="cv-sh">Languages</h2>
+                <ul class="cv-chips">
+                    <li>English</li><li>Nepali</li><li>Maithili</li><li>Hindi</li>
+                </ul>
+
+                <h2 class="cv-sh">Personal</h2>
+                <dl class="cv-personal">
+                    <div><dt>Date of Birth</dt><dd>11 January 2008</dd></div>
+                    <div><dt>Nationality</dt><dd>Nepali</dd></div>
+                    <div><dt>Marital Status</dt><dd>Single</dd></div>
+                    <div><dt>Permanent Address</dt><dd>Chhinamasta Rural Municipality-07, Dhanusha, Nepal</dd></div>
+                    <div><dt>Temporary Address</dt><dd>Koteshwor, Kathmandu, Nepal</dd></div>
+                </dl>
+            </aside>
+
+            <div class="cv-main cv-main--p2">
+                <section>
+                    <p class="cv-kicker">Client Projects · Continued</p>
+                    <div class="cv-cards">
+                        <div class="cv-card">
+                            <h3>Devraj Pathak Website</h3>
+                            <a href="https://devrajpathak.com/" target="_blank" rel="noopener">devrajpathak.com &#8599;</a>
+                            <p>Brand hub linking 3 companies: 50+ course catalogue, service listings, video hero and enquiry form.</p>
+                            <ul class="cv-tags"><li>WordPress</li><li>Custom Theme</li><li>Video Hero</li></ul>
+                        </div>
+                        <div class="cv-card">
+                            <h3>Shiva Tatwa Digital</h3>
+                            <a href="https://shivatatwadigital.com/" target="_blank" rel="noopener">shivatatwadigital.com &#8599;</a>
+                            <p>Redesigned from scratch and migrated hosting from Hostinger to cPanel, with domain and DNS setup.</p>
+                            <ul class="cv-tags"><li>WordPress</li><li>Redesign</li><li>cPanel Migration</li></ul>
+                        </div>
+                        <div class="cv-card cv-card--wide">
+                            <h3>Shiva Tatwa Yogshala <a href="https://shivatatwayogshala.com.np/" target="_blank" rel="noopener">shivatatwayogshala.com.np &#8599;</a></h3>
+                            <p>Himalayan yoga school site; I manage the shared cPanel account hosting all client websites.</p>
+                            <ul class="cv-tags"><li>WordPress</li><li>cPanel</li><li>Hosting Management</li></ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="cv-mh"><span class="cv-mi" aria-hidden="true">&#9881;</span>Personal Projects</h2>
+                    <div class="cv-cards cv-cards--blue">
+                        <div class="cv-card">
+                            <h3>Library Inventory Management System</h3>
+                            <a href="projects.html">Live on Azure &#8599;</a>
+                            <p>Student and Admin roles, book tracking, issue and return workflow, automatic fines, reservations and real-time admin notifications.</p>
+                            <ul class="cv-tags"><li>ASP.NET Core MVC</li><li>SQL Server</li><li>Azure</li></ul>
+                        </div>
+                        <div class="cv-card">
+                            <h3>School Management System</h3>
+                            <a href="projects.html">Live on Azure &#8599;</a>
+                            <p>Multi-role system with dashboards for admin, teachers and students, mark entry, automated results and notifications.</p>
+                            <ul class="cv-tags"><li>ASP.NET Core MVC</li><li>EF Core</li><li>MySQL</li></ul>
+                        </div>
+                        <div class="cv-card">
+                            <h3>Bibek Car Rental Website</h3>
+                            <a href="https://bibek-car-rental.vercel.app/" target="_blank" rel="noopener">bibek-car-rental.vercel.app &#8599;</a>
+                            <p>Vehicle listings, booking form, live price calculation, WhatsApp and Gmail integration, dark and light mode, and an admin panel.</p>
+                            <ul class="cv-tags"><li>JavaScript</li><li>Responsive UI</li><li>Vercel</li></ul>
+                        </div>
+                        <div class="cv-card">
+                            <h3>Yadav Ji Doodh Dairy Website</h3>
+                            <a href="https://yadav-jii-doodhdairy.vercel.app/" target="_blank" rel="noopener">yadav-jii-doodhdairy.vercel.app &#8599;</a>
+                            <p>Dairy business website with product catalogue, WhatsApp ordering system, contact form and image gallery.</p>
+                            <ul class="cv-tags"><li>HTML/CSS</li><li>JavaScript</li><li>Vercel</li></ul>
+                        </div>
+                        <div class="cv-card cv-card--wide">
+                            <h3>Personal Portfolio Website <a href="https://bibek-yadav.com.np/">bibek-yadav.com.np &#8599;</a></h3>
+                            <p>Portfolio showcasing my skills, projects and achievements, with custom UI/UX, animations and a fully responsive layout, deployed on Cloudflare Pages.</p>
+                            <ul class="cv-tags"><li>Custom UI/UX</li><li>Animations</li><li>Cloudflare Pages</li></ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </article>
+
     </main>
 
-    <footer class="cv-page-foot">
-        <p>&copy; 2026 Bibek Kumar Yadav · <a href="index.html">bibek-yadav.com.np</a> · <a href="contact.html">Contact me</a></p>
-    </footer>
+    <div class="doc-toast" id="docToast" role="status" aria-live="polite"></div>
 
-    <script src="footer-cv.js" defer></script>
+    <script src="cv.js" defer></script>
 </body>
 </html>
