@@ -43,6 +43,7 @@
 ## Pages
 
 - [Profile & photo](https://bibek-yadav.com.np/bibek-yadav-ismt): Bibek Yadav, ISMT College, quick facts and official photo
+- [CV](https://bibek-yadav.com.np/cv): full CV as a web page
 - [About](https://bibek-yadav.com.np/about): background, journey and soft skills
 - [Experience & Education](https://bibek-yadav.com.np/education): work and education timeline
 - [Skills](https://bibek-yadav.com.np/skills): technical skills and where they were used
