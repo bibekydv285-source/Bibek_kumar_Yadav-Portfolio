@@ -17,7 +17,7 @@
 
 ## Work experience
 
-- Web Developer at Shiva Tatwa Digital, Budhanilkantha, Kathmandu (August 2026 to present). Designed, built and launched 5 live client websites on custom WordPress themes, and manages hosting on cPanel (domains, DNS, site migrations).
+- Web Developer at Shiva Tatwa Digital, Budhanilkantha, Kathmandu (August 2026 to present). Designed, built and launched 6 live client websites on custom WordPress themes, and manages hosting on cPanel (domains, DNS, site migrations).
 
 ## Skills
 
@@ -30,6 +30,7 @@
 
 ## Projects
 
+- [Daewoo Travels and Tours](https://daewootravels.com/): yoga training, retreat and tour booking website, as lead developer (WordPress)
 - [Shiv Tattva Yog School](https://shivtattvayogschool.com/): yoga school website with course pages, online booking and payment pages (WordPress)
 - [Pirelune](https://pirelune.com/): handmade crystal jewellery store with filters, search and custom orders (WordPress)
 - [Devraj Pathak](https://devrajpathak.com/): personal brand site linking three companies (WordPress)
